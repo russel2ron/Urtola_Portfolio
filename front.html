@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/front.css">
+    <link rel="icon" href="img/logo.png" type="image/icon type">
+    <script src="https://kit.fontawesome.com/6e9420fe3f.js" crossorigin="anonymous"></script>
+    <title>Urtola's Website Portfolio</title>
+</head>
+<body class="landing">
+    <div class="landing-background" aria-hidden="true"></div>
+
+    <main class="landing-main">
+        <section class="landing-hero" aria-labelledby="hero-title">
+            <div class="landing-hero__content">
+                <p class="eyebrow">Hello, I'm</p>
+                <h1 id="hero-title">Ron Russel Urtola</h1>
+                <p class="lead">A web development student crafting thoughtful, user-focused experiences. Step inside to explore my story, skills, and latest creations.<br><br>
+                And welcome to my website!</p>
+                <div class="landing-actions">
+                    <a href="home.html" class="btn btn--primary">Enter Portfolio</a>
+                    <a href="projects.html" class="btn btn--ghost">View Projects</a>
+                </div>
+            </div>
+            <aside class="landing-highlight" aria-label="Profile preview">
+                <img src="img/ron1.jfif" alt="Ron Russel Portrait" class="landing-image">
+            </aside>
+        </section>
+    </main>
+
+    <footer class="landing-footer">
+        <p>© <span id="year"></span> Ron Russel Urtola. Designed with passion and curiosity.</p>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
